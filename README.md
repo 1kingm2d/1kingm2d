@@ -17,3 +17,4 @@ Here are some ideas to get you started:
 
 [![1kingm2d's GitHub achievements](https://gitshine.com/card/1kingm2d?layout=achievements)](https://gitshine.com/achievements/1kingm2d)
 [![torvalds' GitHub stats](https://gitshine.com/card/torvalds?layout=snake)](https://gitshine.com/stats/torvalds)
+[![torvalds' GitHub stats](https://gitshine.com/card/torvalds?layout=languages)](https://gitshine.com/stats/torvalds)
