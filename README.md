@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 [![1kingm2d's GitHub badges](https://gitshine.com/badges/1kingm2d)](https://gitshine.com/stats/1kingm2d#badges)
 [![1kingm2d's GitHub stats](https://gitshine.com/card/1kingm2d)](https://gitshine.com/stats/1kingm2d)
-[![torvalds' GitHub stats](https://gitshine.com/card/torvalds?layout=languages)](https://gitshine.com/stats/torvalds)
+[![torvalds' GitHub stats](https://gitshine.com/card/torvalds?layout=languages)](https://gitshine.com/stats/1kingm2d)
