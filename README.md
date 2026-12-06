@@ -16,5 +16,5 @@ Here are some ideas to get you started:
 -->
 
 [![1kingm2d's GitHub badges](https://gitshine.com/badges/1kingm2d)](https://gitshine.com/stats/1kingm2d#badges)
-[![1kingm2d's GitHub stats](https://gitshine.com/card/1kingm2d)](https://gitshine.com/stats/1kingm2d)
+[![1kingm2d's GitHub stats](https://gitshine.com/card/1kingm2d?layout=snake)](https://gitshine.com/stats/1kingm2d)
 [![1kingm2d's GitHub stats](https://gitshine.com/card/1kingm2d?layout=languages)](https://gitshine.com/stats/1kingm2d)
